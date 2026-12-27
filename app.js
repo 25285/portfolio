@@ -30,7 +30,7 @@
       let a = e.currentTarget, r = a.getBoundingClientRect();
       a.style.setProperty("--rx", (0.5 - (e.clientY - r.top) / r.height) * 14 + "deg");
       a.style.setProperty("--ry", ((e.clientX - r.left) / r.width - 0.5) * 14 + "deg");
-    } }, /* @__PURE__ */ D.createElement("div", { className: "cover c" + i }, /* @__PURE__ */ D.createElement("b", { "aria-hidden": "true" }, icon), /* @__PURE__ */ D.createElement("small", null, "0", i + 1, " / ", type)), /* @__PURE__ */ D.createElement("h3", null, title, " \u2197"), /* @__PURE__ */ D.createElement("p", null, desc), /* @__PURE__ */ D.createElement("small", null, tech), /* @__PURE__ */ D.createElement("strong", null, ["Launch Fiesta", "View source", "Open DockerBuddy (login required)", "Open Messenger"][i], " \u2197")) : null)));
+    } }, /* @__PURE__ */ D.createElement("div", { className: "cover c" + i }, /* @__PURE__ */ D.createElement("b", { "aria-hidden": "true" }, icon), /* @__PURE__ */ D.createElement("small", null, "0", i + 1, " / ", type)), /* @__PURE__ */ D.createElement("h3", null, title, " \u2197"), /* @__PURE__ */ D.createElement("p", null, desc), /* @__PURE__ */ D.createElement("small", null, tech), /* @__PURE__ */ D.createElement("strong", null, ["Launch Fiesta", "View source", "Try DockerBuddy", "Open Messenger"][i], " \u2197")) : null)));
   }
   function Credentials() {
     return /* @__PURE__ */ D.createElement("section", { className: "sec", id: "credentials" }, /* @__PURE__ */ D.createElement("h2", null, "Certifications."), [["Microsoft", "Azure AI Fundamentals (AI-900)"], ["Microsoft", "Azure Fundamentals (AZ-900)"], ["ServiceNow", "Certified System Administrator"], ["SAP", "Data Analyst \u2014 SAP Analytics Cloud"], ["MongoDB", "Node.js Developer Path for SmartBridge"]].map(([org, title]) => /* @__PURE__ */ D.createElement("details", { key: title }, /* @__PURE__ */ D.createElement("summary", null, title, /* @__PURE__ */ D.createElement("small", null, org)), /* @__PURE__ */ D.createElement("a", { href: "mailto:brothersreddy2009@gmail.com?subject=" + encodeURIComponent("Certificate request \u2014 " + title) }, "Request a copy by email \u2197"))));
@@ -42,7 +42,7 @@
       portfolioProjects = [
         ["Fiesta", "Full stack", "QR tickets, one-time check-in and automatic waitlists for college events.", "React \xB7 Express \xB7 MongoDB", "https://fiesta-taupe-eight.vercel.app/", "\u2733"],
         ["Traffic Violation Detection", "Vision", "Detect traffic violations and read number plates in a Django dashboard.", "YOLOv8 \xB7 OpenCV \xB7 SQLite", "traffic-violation-detection", "\u26F6"],
-        ["Document Q&A", "AI", "DockerBuddy answers questions about private Docker notes in PDF, DOCX or plain text.", "Python \xB7 Flask \xB7 Docker", "https://dockerbuddy-25285.onrender.com", "Q?"],
+        ["DockerBuddy \xB7 Document Q&A", "AI", "Try a sample question or upload Docker notes in a private guest session. No sign-in required.", "Python \xB7 Flask \xB7 Docker", "https://dockerbuddy-25285.onrender.com", "Q?"],
         ["Real-Time Messenger", "Full stack", "Exchange messages in a browser over a persistent Socket.IO connection.", "Flask \xB7 Socket.IO \xB7 CSS", "https://messenger-25285.onrender.com", "\xB7\xB7\xB7"]
       ];
       career = [
